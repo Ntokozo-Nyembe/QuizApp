@@ -1,0 +1,14 @@
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.AssemblyInfoInputs.cache
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.AssemblyInfo.cs
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.csproj.CoreCompileInputs.cache
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/bin/Debug/net10.0/Quiz
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/bin/Debug/net10.0/Quiz.deps.json
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/bin/Debug/net10.0/Quiz.runtimeconfig.json
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/bin/Debug/net10.0/Quiz.dll
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/bin/Debug/net10.0/Quiz.pdb
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.dll
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/refint/Quiz.dll
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.pdb
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/Quiz.genruntimeconfig.cache
+/Users/ntokozo.nyembe@core.co.za/Desktop/Quiz/obj/Debug/net10.0/ref/Quiz.dll
